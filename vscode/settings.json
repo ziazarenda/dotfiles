@@ -2,27 +2,19 @@
   "telemetry.telemetryLevel": "off",
   "workbench.enableExperiments": false,
   "update.mode": "manual",
-
-  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
-  "python.terminal.activateEnvironment": true,
-  "python.languageServer": "None",
+  "python.languageServer": "Basedpyright",
   "basedpyright.analysis.typeCheckingMode": "standard",
   "basedpyright.analysis.diagnosticMode": "openFilesOnly",
-  "basedpyright.importStrategy": "useBundled",
-
-  "files.autoSave": "onFocusChange",
+  "python.terminal.activateEnvironment": true,
   "editor.formatOnSave": true,
   "[python]": {
-    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.defaultFormatter": "charliermarsh.ruff",
     "editor.formatOnSave": true,
     "editor.formatOnType": true,
     "editor.codeActionsOnSave": {
       "source.organizeImports": "explicit"
     }
   },
-  "autoDocstring.docstringFormat": "google",
-  "autoDocstring.guessTypes": true,
-
   "workbench.colorTheme": "Tokyo Night",
   "workbench.iconTheme": "ayu",
   "editor.fontFamily": "'JetBrainsMono Nerd Font', Consolas, monospace",
