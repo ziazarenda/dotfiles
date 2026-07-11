@@ -20,13 +20,13 @@
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "buffer_font_size": 14,
   "theme": {
-    "mode": "system",
-    "light": "Ayu Light",
-    "dark": "Ayu Dark"
+      "mode": "system",
+      "light": "Catppuccin Latte",
+      "dark": "Catppuccin Mocha"
   },
   "icon_theme": {
     "mode": "system",
     "light": "Zed (Default)",
-    "dark": "Catppuccin Frappé"
+    "dark": "Catppuccin Mocha"
   }
 }
