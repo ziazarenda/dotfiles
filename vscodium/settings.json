@@ -1,0 +1,32 @@
+{
+    // --- THEME & UI ---
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', monospace",
+    "editor.fontSize": 14,
+    "editor.fontLigatures": true,
+    
+    "workbench.startupEditor": "none",
+    "workbench.activityBar.location": "top", 
+    "workbench.layoutControl.enabled": false,
+    "window.menuBarVisibility": "toggle",
+    "editor.scrollbar.vertical": "hidden",
+    "workbench.statusBar.visible": true,
+
+    // --- VIM MODE ---
+    "vim.useSystemClipboard": true,
+    "editor.lineNumbers": "relative", 
+    "vim.hlsearch": true,
+
+    // --- TELEMETRY (Disabled by default in Codium, but good to have) ---
+    "telemetry.telemetryLevel": "off",
+
+    // --- WINDOW BEHAVIOR ---
+    "window.openFilesInNewWindow": "off",
+    "window.titleBarStyle": "custom",
+
+    // --- SMOOTHNESS ---
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "workbench.list.smoothScrolling": true
+}
