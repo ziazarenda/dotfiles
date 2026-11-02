@@ -1,10 +1,20 @@
 {
+  "diff_view_style": "unified",
+  "agent_servers": {
+    "antigravity-acp": {
+      "default_config_options": {
+        "model": "gemini-3.8-flash",
+        "thinking_level": "high"
+      },
+      "type": "registry"
+    }
+  },
   "agent": {
-    "default_profile": "write",
+    "default_profile": "ask",
     "default_model": {
-      "provider": "google",
-      "model": "gemini-2.5-flash",
-      "enable_thinking": true
+      "provider": "ollama",
+      "model": "qwen2.5-coder:14b",
+      "enable_thinking": false
     },
     "favorite_models": [],
     "model_parameters": []
